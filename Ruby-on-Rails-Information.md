@@ -33,7 +33,8 @@ Some useful features of Ruby include*:
 - Implemented on all major platforms
 - Large standard library, including modules for YAML, JSON, XML, CGI, OpenSSL, HTTP, FTP, RSS, curses, zlib and Tk
 - Just-in-time compilation
-###### **This list was an excerpt from this [page](https://en.wikipedia.org/wiki/Ruby_(programming_language)#Semantics_and_philosophy)*
+
+**This list was an excerpt from this [page](https://en.wikipedia.org/wiki/Ruby_(programming_language)#Semantics_and_philosophy)*
 
 ### Rails Overview
 
