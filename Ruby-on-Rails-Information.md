@@ -1,5 +1,5 @@
 # Ruby on Rails
-## Here is a brief overview of Ruby on Rails and how we used it in this project
+## Overview of our usage of Ruby on Rails
 
 ### Ruby Overview
 
