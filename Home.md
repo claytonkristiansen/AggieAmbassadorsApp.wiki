@@ -27,7 +27,6 @@ This code has been run and tested on:
 * Nodejs - v16.9.1
 * Yarn - 1.22.11
 
-
 ## External Deps  ##
 
 * Docker - Download latest version at https://www.docker.com/products/docker-desktop
@@ -39,7 +38,6 @@ This code has been run and tested on:
 Download this code repository by using git:
 
  `git clone git@github.com:claytonkristiansen/AggieAmbassadorsApp.git`
-
 
 ## Tests ##
 
