@@ -66,7 +66,7 @@ The application can be seen using a browser and navigating to http://localhost:3
 
 ## Environmental Variables/Files ##
 
-** We do not currently require any environment variables to run this project.
+Environment variables need to be set for the Google oAuth client key and client secret as well as the email_username and email_password
 
 ## Deployment ##
 
